@@ -1,0 +1,124 @@
+/*Reset*/
+
+*{
+    margin:0;//Margem
+    padding:0;//Espaçamento
+    box-size:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;//Fonte da página
+    line-height: 1.6;//Altura da linha
+}
+
+/*Header*/ //Cabeçalho
+header {
+    background: #1e1e2f;//Cor do background
+    color: white;
+    padding: 20px;
+}
+
+header h1{
+    text-align: center; //Alinhamento do texto
+    margin-bottom: 10px;//Margem da parte de baixo
+}
+
+.menu{ //Classe
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a{//Âncora para a classe
+    color: white;
+    text-decoration: none;
+}
+
+/*Hero*/
+.hero {
+    background: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;//Esoaçamento, altura e largura
+}
+
+.hero buttom{
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: #1e1e2f;
+    color: white;
+    cursor: pointer;
+}
+
+/*Serviços*/
+.servicos{
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.card{
+    background: #f4f4f4;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.card ul{
+    list-style: square;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/*Tabela*/
+.planos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th,td{
+    border: 2px solid #ccc;
+    padding: 10px;
+}
+
+th {
+    background: #1e1e2f;
+    color: white;
+}
+
+/*Footer*/
+footer {
+    background: #1e1e2f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/*Responsividade*/
+@media (max-width: 768px){
+    .menu{
+        flex-direction: column;
+        align-itens: center;
+    }
+    .cards {
+        flex-direction: column;
+        align-itens: center;
+    }
+    table{
+        width: 100%;
+    }
+}
